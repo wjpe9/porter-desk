@@ -1,4 +1,4 @@
-# Porter Desk — Sistema de gestión de reservas
+# Porter Desk - Sistema de gestión de reservas
 
 Proyecto independiente de **front-end** para portafolio. Representa el panel administrativo de una agencia de viajes ficticia. Se desarrolló con HTML, CSS y JavaScript puro, sin frameworks ni backend.
 
